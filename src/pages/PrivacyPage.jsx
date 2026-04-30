@@ -18,8 +18,8 @@ export default function PrivacyPage() {
         </p>
         <p>
           For privacy-related questions, contact{" "}
-          <a className="text-cyan-300" href="mailto:hello@data8x.ai">
-            hello@data8x.ai
+          <a className="text-cyan-300" href="mailto:info@data8x.com">
+            info@data8x.com
           </a>
           .
         </p>

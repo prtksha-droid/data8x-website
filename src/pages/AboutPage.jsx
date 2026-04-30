@@ -1,50 +1,95 @@
 import SectionHeader from "../components/SectionHeader";
 
 export default function AboutPage() {
-  const cards = [
+  const focusAreas = [
     {
-      title: "Enterprise Data Heritage",
-      text: "DATA8X is built on deep experience in enterprise data management, governance, and transformation.",
+      title: "Gen AI Products & Literacy",
+      text: "Helping enterprises understand, adopt, and scale Generative AI through product-led and literacy-focused programs.",
     },
     {
-      title: "Responsible by Design",
-      text: "Trust, risk, transparency, and oversight are built into the way DATA8X approaches AI adoption.",
+      title: "Gen AI Use Case Implementation",
+      text: "Supporting organizations in building and deploying practical Gen AI use cases for digital transformation.",
     },
     {
-      title: "Execution Focus",
-      text: "The goal is not isolated pilots. It is measurable enterprise impact through scalable AI execution.",
+      title: "Compliance and Responsible AI",
+      text: "Embedding trust, governance, compliance, and responsible AI principles into enterprise AI adoption.",
     },
   ];
 
+  const partners = [
+    "Responsible AI Institute",
+    "Google Cloud Partner",
+  ];
+
+  const customers = [
+    "Hitachi",
+    "Tsuyo",
+    "Government of Tripura",
+  ];
+
   return (
-    <main className="mx-auto max-w-7xl px-6 py-20">
+    <main className="mx-auto max-w-7xl px-6 py-24">
       <SectionHeader
-        eyebrow="About"
-        title="Enterprise data roots with a modern AI-first vision."
-        text="DATA8X brings together deep expertise in data management, governance, and enterprise transformation with a practical Generative AI mindset."
+        eyebrow="About DATA8X"
+        title="Gen AI products, consulting, and literacy for enterprise transformation."
+        text="DATA8X specializes in providing Gen AI products, consulting, and literacy to enterprises and organizations, enabling them to build and deploy use cases that accelerate digital transformation growth."
       />
 
       <div className="mt-10 grid gap-6 md:grid-cols-3">
-        {cards.map((card) => (
+        {focusAreas.map((item) => (
           <div
-            key={card.title}
-            className="rounded-3xl border border-white/10 bg-white/5 p-6"
+            key={item.title}
+            className="rounded-3xl border border-white/10 bg-slate-900/60 backdrop-blur p-6 hover:bg-slate-900/80 transition"
           >
-            <h3 className="text-xl font-semibold text-white">{card.title}</h3>
-            <p className="mt-3 text-sm leading-7 text-slate-300">{card.text}</p>
+            <h3 className="text-xl font-semibold tracking-tight text-white">
+              {item.title}
+            </h3>
+            <p className="mt-3 text-sm leading-7 text-slate-300">
+              {item.text}
+            </p>
           </div>
         ))}
       </div>
 
-      <div className="mt-12 rounded-3xl border border-white/10 bg-slate-900/60 p-8">
-        <h3 className="text-2xl font-semibold text-white">Why DATA8X exists</h3>
-        <p className="mt-4 text-base leading-8 text-slate-300">
-          Enterprises need more than AI experimentation. They need trusted,
-          governed, and scalable approaches that align with business goals.
-          DATA8X helps bridge that gap by combining enterprise data discipline
-          with modern AI execution.
-        </p>
-      </div>
+      <section className="mt-16">
+        <SectionHeader
+          eyebrow="Ecosystem"
+          title="Partners and customers"
+          text="DATA8X works with trusted ecosystem partners and enterprise customers to deliver measurable AI and data transformation outcomes."
+        />
+
+        <div className="mt-10 grid gap-8 lg:grid-cols-2">
+          <div className="rounded-3xl border border-white/10 bg-slate-900/60 backdrop-blur p-6">
+            <h3 className="text-xl font-semibold text-white">Partners</h3>
+
+            <div className="mt-6 grid gap-4 sm:grid-cols-2">
+              {partners.map((partner) => (
+                <div
+                  key={partner}
+                  className="flex h-24 items-center justify-center rounded-2xl border border-white/10 bg-white/5 px-4 text-center text-sm font-medium text-slate-300"
+                >
+                  {partner}
+                </div>
+              ))}
+            </div>
+          </div>
+
+          <div className="rounded-3xl border border-white/10 bg-slate-900/60 backdrop-blur p-6">
+            <h3 className="text-xl font-semibold text-white">Customers</h3>
+
+            <div className="mt-6 grid gap-4 sm:grid-cols-3">
+              {customers.map((customer) => (
+                <div
+                  key={customer}
+                  className="flex h-24 items-center justify-center rounded-2xl border border-white/10 bg-white/5 px-4 text-center text-sm font-medium text-slate-300"
+                >
+                  {customer}
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
   );
 }

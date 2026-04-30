@@ -31,8 +31,8 @@ export default function SolutionsPage() {
   return (
     <main className="mx-auto max-w-7xl px-6 py-20">
       <SectionHeader
-        eyebrow="Solutions"
-        title="What DATA8X helps enterprises do"
+        eyebrow="Services"
+        title="Enterprise services for trusted data and AI transformation"
         text="From strategy to governance to scalable implementation, DATA8X supports a more trusted path to enterprise AI value."
       />
 

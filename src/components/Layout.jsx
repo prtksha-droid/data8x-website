@@ -4,11 +4,13 @@ import { Menu, X, Linkedin } from "lucide-react";
 import SEO from "./SEO";
 
 const navItems = [
-  { label: "Home", to: "/" },
   { label: "About", to: "/about" },
-  { label: "Solutions", to: "/solutions" },
-  { label: "Responsible AI", to: "/responsible-ai" },
-  { label: "Contact", to: "/contact" },
+  { label: "Home", to: "/" },
+  { label: "Product", to: "/product" },
+  { label: "Services", to: "/services" },
+  { label: "Learning", to: "/learning" },
+  { label: "Blog", to: "/blog" },
+  { label: "Contact Us", to: "/contact" },
 ];
 
 export default function Layout({ children }) {
@@ -21,9 +23,11 @@ export default function Layout({ children }) {
       <header className="sticky top-0 z-50 border-b border-white/10 bg-slate-950/80 backdrop-blur">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
           <Link to="/" className="flex items-center gap-3">
-            <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-gradient-to-br from-cyan-400 to-indigo-500 text-sm font-bold text-slate-950">
-              D8
-            </div>
+            <img
+  src="/logo/data8x-icon-white.png"
+  alt="DATA8X"
+  className="h-11 w-11 rounded-2xl object-contain bg-slate-900 p-2"
+/>
             <div>
               <div className="text-2xl font-bold tracking-tight">DATA8X</div>
               <div className="text-xs text-slate-400">
@@ -130,8 +134,8 @@ export default function Layout({ children }) {
             </h3>
             <div className="mt-4 space-y-3 text-sm text-slate-400">
               <p>Chapel Hill, North Carolina</p>
-              <a href="mailto:hello@data8x.ai" className="block hover:text-white">
-                hello@data8x.ai
+              <a href="mailto:info@data8x.com" className="block hover:text-white">
+                info@data8x.com
               </a>
               <a
                 href="https://www.linkedin.com/company/data8x/"
@@ -141,6 +145,9 @@ export default function Layout({ children }) {
               >
                 <Linkedin size={16} /> LinkedIn
               </a>
+              <Link to="/privacy" className="block hover:text-white">
+                Privacy Policy
+              </Link>
             </div>
           </div>
         </div>
