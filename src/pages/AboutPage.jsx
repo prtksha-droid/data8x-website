@@ -63,14 +63,21 @@ export default function AboutPage() {
             <h3 className="text-xl font-semibold text-white">Partners</h3>
 
             <div className="mt-6 grid gap-4 sm:grid-cols-2">
-              {partners.map((partner) => (
-                <div
-                  key={partner}
-                  className="flex h-24 items-center justify-center rounded-2xl border border-white/10 bg-white/5 px-4 text-center text-sm font-medium text-slate-300"
-                >
-                  {partner}
-                </div>
-              ))}
+              {[
+  { name: "Responsible AI Institute", logo: "/partners/rai.png" },
+  { name: "Google Cloud", logo: "/partners/google-cloud.png" },
+].map((partner) => (
+  <div
+    key={partner.name}
+    className="flex h-24 items-center justify-center rounded-2xl border border-white/10 bg-white/95 p-4 hover:scale-105 transition"
+  >
+    <img
+      src={partner.logo}
+      alt={partner.name}
+      className="max-h-10 max-w-[140px] object-contain"
+    />
+  </div>
+))}
             </div>
           </div>
 
@@ -78,14 +85,22 @@ export default function AboutPage() {
             <h3 className="text-xl font-semibold text-white">Customers</h3>
 
             <div className="mt-6 grid gap-4 sm:grid-cols-3">
-              {customers.map((customer) => (
-                <div
-                  key={customer}
-                  className="flex h-24 items-center justify-center rounded-2xl border border-white/10 bg-white/5 px-4 text-center text-sm font-medium text-slate-300"
-                >
-                  {customer}
-                </div>
-              ))}
+              {[
+  { name: "Hitachi", logo: "/customers/hitachi.png" },
+  { name: "Tsuyo", logo: "/customers/tsuyo.png" },
+  { name: "Government of Tripura", logo: "/customers/tripura.png" },
+].map((customer) => (
+  <div
+    key={customer.name}
+    className="flex h-24 items-center justify-center rounded-2xl border border-white/10 bg-white/95 p-4 hover:scale-105 transition"
+  >
+    <img
+      src={customer.logo}
+      alt={customer.name}
+      className="max-h-10 max-w-[140px] object-contain"
+    />
+  </div>
+))}
             </div>
           </div>
         </div>
