@@ -10,7 +10,7 @@ const navItems = [
   { label: "Services", to: "/services" },
   { label: "Learning", to: "/learning" },
   { label: "Blog", to: "/blog" },
-  { label: "Contact Us", to: "/contact" },
+  { label: "Book a Demo", to: "/contact" },
 ];
 
 export default function Layout({ children }) {
@@ -49,12 +49,6 @@ export default function Layout({ children }) {
               </NavLink>
             ))}
 
-            <Link
-              to="/contact"
-              className="rounded-2xl border border-white/10 bg-white/5 px-4 py-2 font-medium text-white transition hover:bg-white/10"
-            >
-              Talk to DATA8X
-            </Link>
           </nav>
 
           <button
@@ -81,13 +75,6 @@ export default function Layout({ children }) {
                 </NavLink>
               ))}
 
-              <Link
-                to="/contact"
-                className="rounded-2xl border border-white/10 bg-white/5 px-4 py-3 font-medium text-white"
-                onClick={() => setMobileOpen(false)}
-              >
-                Talk to DATA8X
-              </Link>
             </nav>
           </div>
         )}
@@ -120,7 +107,7 @@ export default function Layout({ children }) {
         <Link to="/services" className="block hover:text-white">Services</Link>
         <Link to="/learning" className="block hover:text-white">Learning</Link>
         <Link to="/blog" className="block hover:text-white">Blog</Link>
-        <Link to="/contact" className="block hover:text-white">Contact Us</Link>
+        <Link to="/contact" className="block hover:text-white">Book a Demo</Link>
       </div>
     </div>
 
